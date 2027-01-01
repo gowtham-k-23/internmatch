@@ -1,0 +1,256 @@
+export const DEFAULT_WEIGHTS = {
+  skills: 40,
+  domain: 25,
+  education: 15,
+  location: 10,
+  experience: 10,
+}
+
+export const WEIGHT_META = [
+  {
+    key: 'skills',
+    label: 'Skills',
+    description: "Which required skills you have, and which you don't yet.",
+  },
+  {
+    key: 'domain',
+    label: 'Domain & interests',
+    description: 'How close the role is to what you want to work on.',
+  },
+  {
+    key: 'education',
+    label: 'Education',
+    description: "Your degree and department against what's preferred.",
+  },
+  {
+    key: 'location',
+    label: 'Location',
+    description: 'Your preferred city, or remote.',
+  },
+  {
+    key: 'experience',
+    label: 'Experience',
+    description: 'Whether the level asked for suits you.',
+  },
+]
+
+export const DOMAIN_OPTIONS = [
+  'AI & Machine Learning',
+  'Backend',
+  'Frontend',
+  'Full Stack',
+  'Data Science',
+  'Cloud & DevOps',
+  'Product & Design',
+  'Cybersecurity',
+]
+
+export const DEGREE_OPTIONS = ['B.Tech', 'B.E.', 'B.Sc', 'BCA', 'M.Tech', 'MCA', 'Any']
+
+export const DEPARTMENT_OPTIONS = [
+  'Computer Science',
+  'Data Science & AI',
+  'Information Technology',
+  'Electronics & ECE',
+  'Design / HCI',
+  'Mathematics & Statistics',
+]
+
+export const LOCATION_OPTIONS = [
+  'Hyderabad',
+  'Bengaluru',
+  'Pune',
+  'Chennai',
+  'Mumbai',
+  'Delhi NCR',
+  'Remote',
+]
+
+export const EXPERIENCE_LEVELS = ['Beginner', 'Intermediate', 'Advanced']
+
+export const SKILL_SUGGESTIONS = [
+  'Python',
+  'SQL',
+  'JavaScript',
+  'TypeScript',
+  'React',
+  'Node.js',
+  'Machine Learning',
+  'TensorFlow',
+  'PyTorch',
+  'Pandas',
+  'Docker',
+  'AWS',
+  'Git',
+  'REST APIs',
+  'Figma',
+  'PostgreSQL',
+  'Tailwind CSS',
+  'Linux',
+]
+
+export const DEFAULT_PROFILE = {
+  skills: ['Python', 'SQL', 'Git', 'REST APIs'],
+  domains: ['AI & Machine Learning', 'Backend'],
+  degree: 'B.Tech',
+  department: 'Computer Science',
+  location: 'Hyderabad',
+  openToRemote: true,
+  experience: 'Beginner',
+}
+
+export const INTERNSHIPS = [
+  {
+    id: 'abc-python-intern',
+    title: 'Python Developer Intern',
+    company: 'ABC Technologies',
+    location: 'Hyderabad',
+    remote: false,
+    stipend: '₹22,000 / mo',
+    duration: '6 months',
+    domain: 'AI & Machine Learning',
+    relatedDomains: ['Backend', 'Data Science'],
+    requiredSkills: ['Python', 'SQL', 'Machine Learning', 'TensorFlow'],
+    preferredDegrees: ['B.Tech', 'B.E.', 'M.Tech', 'MCA'],
+    preferredDepartments: ['Computer Science', 'Data Science & AI', 'Information Technology'],
+    experienceLevel: 'Beginner',
+    summary:
+      'Build data pipelines and assist ML engineers in training and evaluating recommendation models.',
+  },
+  {
+    id: 'vertex-backend-api',
+    title: 'Backend Engineering Intern',
+    company: 'Kaveri Systems',
+    location: 'Hyderabad',
+    remote: true,
+    stipend: '₹25,000 / mo',
+    duration: '3–6 months',
+    domain: 'Backend',
+    relatedDomains: ['Full Stack', 'Cloud & DevOps'],
+    requiredSkills: ['Python', 'SQL', 'REST APIs', 'Git', 'Docker'],
+    preferredDegrees: ['B.Tech', 'B.E.', 'BCA', 'MCA'],
+    preferredDepartments: ['Computer Science', 'Information Technology'],
+    experienceLevel: 'Beginner',
+    summary:
+      'Work with the platform team on Python microservices, database indexing, and API observability.',
+  },
+  {
+    id: 'deccan-data-analyst',
+    title: 'Data Science Intern',
+    company: 'Deccan Analytics',
+    location: 'Remote',
+    remote: true,
+    stipend: '₹20,000 / mo',
+    duration: '4 months',
+    domain: 'Data Science',
+    relatedDomains: ['AI & Machine Learning'],
+    requiredSkills: ['Python', 'SQL', 'Pandas', 'Statistics', 'Tableau'],
+    preferredDegrees: ['B.Tech', 'B.Sc', 'M.Tech'],
+    preferredDepartments: ['Data Science & AI', 'Computer Science', 'Mathematics & Statistics'],
+    experienceLevel: 'Beginner',
+    summary:
+      'Clean real-world product datasets, build SQL cohorts, and present actionable insights to stakeholders.',
+  },
+  {
+    id: 'nimbus-frontend',
+    title: 'Frontend React Intern',
+    company: 'Looma Studio',
+    location: 'Bengaluru',
+    remote: true,
+    stipend: '₹28,000 / mo',
+    duration: '6 months',
+    domain: 'Frontend',
+    relatedDomains: ['Full Stack', 'Product & Design'],
+    requiredSkills: ['JavaScript', 'React', 'Tailwind CSS', 'Git', 'TypeScript'],
+    preferredDegrees: ['B.Tech', 'BCA', 'B.Sc', 'Any'],
+    preferredDepartments: ['Computer Science', 'Information Technology', 'Design / HCI'],
+    experienceLevel: 'Beginner',
+    summary:
+      'Ship responsive UI components and interactive dashboards for a collaborative workspace app.',
+  },
+  {
+    id: 'pulse-fullstack',
+    title: 'Full Stack Developer Intern',
+    company: 'PulseGrid',
+    location: 'Pune',
+    remote: false,
+    stipend: '₹24,000 / mo',
+    duration: '6 months',
+    domain: 'Full Stack',
+    relatedDomains: ['Backend', 'Frontend'],
+    requiredSkills: ['JavaScript', 'React', 'Node.js', 'SQL', 'REST APIs'],
+    preferredDegrees: ['B.Tech', 'B.E.', 'MCA'],
+    preferredDepartments: ['Computer Science', 'Information Technology'],
+    experienceLevel: 'Intermediate',
+    summary:
+      'Own features end-to-end across React frontends, Node.js services, and PostgreSQL schemas.',
+  },
+  {
+    id: 'aegis-ml-research',
+    title: 'Applied ML Research Intern',
+    company: 'Nava Labs',
+    location: 'Bengaluru',
+    remote: false,
+    stipend: '₹35,000 / mo',
+    duration: '6 months',
+    domain: 'AI & Machine Learning',
+    relatedDomains: ['Data Science'],
+    requiredSkills: ['Python', 'PyTorch', 'Machine Learning', 'NLP', 'Linux'],
+    preferredDegrees: ['M.Tech', 'B.Tech'],
+    preferredDepartments: ['Data Science & AI', 'Computer Science', 'Mathematics & Statistics'],
+    experienceLevel: 'Intermediate',
+    summary:
+      'Prototype retrieval-augmented generation workflows and run structured evaluation benchmarks.',
+  },
+  {
+    id: 'cloudforge-devops',
+    title: 'Cloud & DevOps Intern',
+    company: 'CloudForge',
+    location: 'Chennai',
+    remote: true,
+    stipend: '₹22,000 / mo',
+    duration: '4 months',
+    domain: 'Cloud & DevOps',
+    relatedDomains: ['Backend', 'Cybersecurity'],
+    requiredSkills: ['Linux', 'Docker', 'AWS', 'Git', 'Python'],
+    preferredDegrees: ['B.Tech', 'B.E.', 'MCA'],
+    preferredDepartments: ['Computer Science', 'Information Technology', 'Electronics & ECE'],
+    experienceLevel: 'Intermediate',
+    summary:
+      'Automate CI/CD workflows, containerize staging services, and monitor cloud cost dashboards.',
+  },
+  {
+    id: 'canvas-product-design',
+    title: 'Product Design Intern',
+    company: 'Veda Health',
+    location: 'Mumbai',
+    remote: true,
+    stipend: '₹18,000 / mo',
+    duration: '3 months',
+    domain: 'Product & Design',
+    relatedDomains: ['Frontend'],
+    requiredSkills: ['Figma', 'User Research', 'Prototyping', 'Design Systems'],
+    preferredDegrees: ['B.Tech', 'B.Sc', 'Any'],
+    preferredDepartments: ['Design / HCI', 'Computer Science', 'Information Technology'],
+    experienceLevel: 'Beginner',
+    summary:
+      'Design patient onboarding flows, run usability sessions, and maintain accessible Figma components.',
+  },
+  {
+    id: 'sentinel-security',
+    title: 'Application Security Intern',
+    company: 'Sentinel OnePay',
+    location: 'Hyderabad',
+    remote: false,
+    stipend: '₹26,000 / mo',
+    duration: '6 months',
+    domain: 'Cybersecurity',
+    relatedDomains: ['Backend', 'Cloud & DevOps'],
+    requiredSkills: ['Linux', 'Python', 'REST APIs', 'Networking', 'OWASP'],
+    preferredDegrees: ['B.Tech', 'M.Tech', 'B.E.'],
+    preferredDepartments: ['Computer Science', 'Information Technology', 'Electronics & ECE'],
+    experienceLevel: 'Intermediate',
+    summary:
+      'Assist in API vulnerability triage, automated dependency scanning, and security tooling scripts.',
+  },
+]
